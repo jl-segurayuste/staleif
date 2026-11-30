@@ -4,6 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from staleif import __version__
 from staleif.analyze import analyze_repo
 from staleif.report import to_console, to_json
 
@@ -28,6 +29,7 @@ def _cmd_scan(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="staleif")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_scan = sub.add_parser("scan", help="Busca guardas de sys.version_info ya muertas")
