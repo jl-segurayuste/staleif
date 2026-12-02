@@ -1,5 +1,9 @@
 # staleif
 
+[![CI](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml)
+[![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/staleif/blob/main/pyproject.toml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/staleif/blob/main/LICENSE)
+
 Encuentra bloques `if sys.version_info < (X, Y):` que ya son código muerto
 — porque el propio `requires-python` del proyecto hace tiempo que dejó de
 soportar versiones tan viejas — con el contexto de git blame de cuándo y
@@ -18,7 +22,7 @@ Total: 1 guarda(s) de versión muerta(s).
 
 ## Así se ve
 
-![Salida de staleif sobre un proyecto de ejemplo](docs/img/demo.svg)
+![Salida de staleif sobre un proyecto de ejemplo](https://raw.githubusercontent.com/jl-segurayuste/staleif/main/docs/img/demo.svg)
 
 <sub>Ejecución real sobre una librería que ya exige Python 3.11 pero conserva guardas para 3.7 (todos los datos son ficticios).</sub>
 

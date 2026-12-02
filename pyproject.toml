@@ -4,11 +4,33 @@ version = "0.1.4"
 description = "Encuentra bloques 'if sys.version_info < (X, Y)' que ya son codigo muerto porque el requires-python del proyecto ya no soporta versiones tan viejas -- con contexto de git blame de cuando se anadieron."
 readme = "README.md"
 license = "MIT"
+authors = [{ name = "José Luis Segura Yuste" }]
+keywords = ["developer-tools", "dead-code", "static-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: Spanish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development :: Quality Assurance",
+]
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.6", "packaging>=23.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "ruff==0.17.6"]
+
+[project.urls]
+Homepage = "https://github.com/jl-segurayuste/staleif"
+Source = "https://github.com/jl-segurayuste/staleif"
+Issues = "https://github.com/jl-segurayuste/staleif/issues"
+Changelog = "https://github.com/jl-segurayuste/staleif/releases"
 
 [project.scripts]
 staleif = "staleif.cli:main"
