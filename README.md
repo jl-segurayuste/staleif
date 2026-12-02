@@ -1,5 +1,6 @@
 # staleif
 
+[![PyPI](https://img.shields.io/pypi/v/staleif.svg)](https://pypi.org/project/staleif/)
 [![CI](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml)
 [![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/staleif/blob/main/pyproject.toml)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/staleif/blob/main/LICENSE)
@@ -41,7 +42,9 @@ matemáticamente inalcanzable — no hace falta ninguna heurística.
 Todavía no está en PyPI:
 
 ```bash
-pip install git+https://github.com/jl-segurayuste/staleif.git
+pipx install staleif    # recomendado para herramientas de línea de comandos
+# o bien
+pip install staleif
 ```
 
 ## Uso
