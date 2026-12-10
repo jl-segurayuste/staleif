@@ -30,7 +30,7 @@ dev = ["pytest>=7.4", "pytest-cov>=5", "mypy==2.4.1", "ruff==0.17.6"]
 Homepage = "https://github.com/jl-segurayuste/staleif"
 Source = "https://github.com/jl-segurayuste/staleif"
 Issues = "https://github.com/jl-segurayuste/staleif/issues"
-Changelog = "https://github.com/jl-segurayuste/staleif/releases"
+Changelog = "https://github.com/jl-segurayuste/staleif/blob/main/CHANGELOG.md"
 
 [project.scripts]
 staleif = "staleif.cli:main"
