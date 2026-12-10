@@ -53,6 +53,7 @@ pip install staleif
 staleif scan .
 staleif scan . --json
 staleif scan . --fail-on-found   # código de salida 1 si hay alguna
+                                 # código 2 si la ruta no existe o no es un directorio
 ```
 
 Lee el `requires-python` de `pyproject.toml`, recorre los ficheros `.py`

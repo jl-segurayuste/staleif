@@ -9,8 +9,22 @@ from staleif.analyze import analyze_repo
 from staleif.report import to_console, to_json
 
 
+def _repo_dir(raw: str) -> Path | None:
+    """Ruta del argumento si es un directorio; si no, avisa por stderr y devuelve None."""
+    path = Path(raw).resolve()
+    if not path.exists():
+        print(f"error: {path} no existe", file=sys.stderr)
+        return None
+    if not path.is_dir():
+        print(f"error: {path} no es un directorio", file=sys.stderr)
+        return None
+    return path
+
+
 def _cmd_scan(args: argparse.Namespace) -> int:
-    repo_path = Path(args.path).resolve()
+    repo_path = _repo_dir(args.path)
+    if repo_path is None:
+        return 2
     findings = analyze_repo(repo_path)
 
     if findings is None:
