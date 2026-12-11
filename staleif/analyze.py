@@ -59,7 +59,7 @@ def analyze_repo(repo_path: Path) -> list[Finding] | None:
             if verdict == "live":
                 continue
             if verdict == "else_dead" and not guard.has_else:
-                continue  # no hay rama else que sea codigo muerto
+                continue  # no hay rama else que sea código muerto
 
             condition = f"sys.version_info {_OP_SYMBOL[guard.op_name]} {guard.threshold}"
             lineno = guard.if_node.lineno

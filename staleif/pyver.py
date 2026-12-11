@@ -22,7 +22,7 @@ def min_python_version(requires_python: str) -> tuple[int, ...] | None:
         if spec.operator in (">=", ">", "~=") or (spec.operator == "==" and spec.version.endswith(".*")):
             try:
                 v = Version(spec.version.removesuffix(".*"))
-            except Exception:  # noqa: BLE001, S112 -- version rara en el specifier, se ignora
+            except Exception:  # noqa: BLE001, S112 -- versión rara en el specifier, se ignora
                 continue
             candidates.append(v.release[:2])
 
