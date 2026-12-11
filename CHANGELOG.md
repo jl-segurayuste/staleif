@@ -5,6 +5,11 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 release en GitHub; desde la 0.1.5, también su paquete en PyPI. Las versiones anteriores a la
 0.1.3 no tienen etiqueta: se publicaron solo en la rama principal.
 
+## [Sin publicar]
+
+### Interno
+- Descripción del paquete en PyPI igual que la del repositorio (faltaban tildes).
+
 ## [0.1.6] — 2026-12-10
 
 ### Corregido
@@ -65,6 +70,7 @@ release en GitHub; desde la 0.1.5, también su paquete en PyPI. Las versiones an
   según el `requires-python` del proyecto, con el contexto de `git blame` de cuándo y por qué se
   añadió cada una.
 
+[Sin publicar]: https://github.com/jl-segurayuste/staleif/compare/v0.1.6...HEAD
 [0.1.6]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.6
 [0.1.5]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.5
 [0.1.4]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.4
