@@ -1,5 +1,7 @@
 # staleif
 
+> **Archivado (diciembre de 2026).** Este repositorio ya no se mantiene. La última versión sigue en PyPI y funciona (`pip install staleif`), pero no recibirá cambios ni correcciones.
+
 [![PyPI](https://img.shields.io/pypi/v/staleif.svg)](https://pypi.org/project/staleif/)
 [![CI](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/staleif/actions/workflows/ci.yml)
 [![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/staleif/blob/main/pyproject.toml)
