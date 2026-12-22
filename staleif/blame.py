@@ -7,7 +7,7 @@ from pathlib import Path
 def blame_line(repo_path: Path, relpath: str, lineno: int) -> dict[str, str] | None:
     """Autor/commit/resumen de la línea `lineno` de `relpath`, vía `git blame`."""
     result = subprocess.run(
-        ["git", "blame", "-L", f"{lineno},{lineno}", "--porcelain", "--", relpath],
+        ["git", "-c", "core.fsmonitor=false", "blame", "-L", f"{lineno},{lineno}", "--porcelain", "--", relpath],
         cwd=repo_path,
         capture_output=True,
         text=True,
