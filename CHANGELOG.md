@@ -7,6 +7,13 @@ release en GitHub; desde la 0.1.5, también su paquete en PyPI. Las versiones an
 
 ## [Sin publicar]
 
+## [0.1.7] — 2026-12-24
+
+### Seguridad
+- Analizar un repositorio ajeno cuyo `.git/config` definiera `core.fsmonitor` ejecutaba ese programa.
+  Ahora se anula en las llamadas a git. Un repositorio clonado no trae esa configuración; sí puede
+  traerla uno recibido como carpeta o ZIP.
+
 ### Interno
 - Descripción del paquete en PyPI igual que la del repositorio (faltaban tildes).
 
@@ -70,7 +77,8 @@ release en GitHub; desde la 0.1.5, también su paquete en PyPI. Las versiones an
   según el `requires-python` del proyecto, con el contexto de `git blame` de cuándo y por qué se
   añadió cada una.
 
-[Sin publicar]: https://github.com/jl-segurayuste/staleif/compare/v0.1.6...HEAD
+[Sin publicar]: https://github.com/jl-segurayuste/staleif/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.7
 [0.1.6]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.6
 [0.1.5]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.5
 [0.1.4]: https://github.com/jl-segurayuste/staleif/releases/tag/v0.1.4

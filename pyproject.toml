@@ -1,6 +1,6 @@
 [project]
 name = "staleif"
-version = "0.1.6"
+version = "0.1.7"
 description = "Encuentra bloques if sys.version_info < (X, Y) que ya son código muerto según el requires-python del proyecto, con el contexto de git blame."
 readme = "README.md"
 license = "MIT"
